@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Store – Multiple Products</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+    }
+    .product {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      width: 350px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+    h2 {
+      font-size: 22px;
+      color: #333;
+      margin-bottom: 10px;
+    }
+    p.price {
+      font-size: 20px;
+      color: #e74c3c;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+    input[type=number] {
+      width: 60px;
+      padding: 5px;
+      font-size: 16px;
+      text-align: center;
+    }
+    input[type=submit] {
+      background-color: #0070ba;
+      color: #fff;
+      border: none;
+      padding: 12px 25px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+    input[type=submit]:hover {
+      background-color: #005c99;
+    }
+  </style>
+</head>
+<body>
+
+<h1 style="text-align:center; margin-bottom:30px;">Store</h1>
+
+<div class="container">
+
+  <!-- Product 1 -->
+  <div class="product">
+    <h2>Apple Watch Ultra 2</h2>
+    <img src="apple-watch-ultra-2.jpg" alt="Apple Watch Ultra 2">
+    <p class="price">80 USD</p>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+      <input type="hidden" name="cmd" value="_xclick">
+      <input type="hidden" name="business" value="Dee200014Blanche794@outlook.com">
+      <input type="hidden" name="item_name" value="Apple Watch Ultra 2">
+      <input type="hidden" name="amount" value="80.00">
+      <input type="hidden" name="currency_code" value="USD">
+      <label for="quantity1">Số lượng (tối đa 10):</label>
+      <input type="number" id="quantity1" name="quantity" value="1" min="1" max="10">
+      <input type="submit" value="Mua ngay – PayPal">
+    </form>
+  </div>
+
+  <!-- Product 2 -->
+  <div class="product">
+    <h2>Example Product</h2>
+    <img src="camera.jpg" alt="Example Product">
+    <p class="price">250 USD</p>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+      <input type="hidden" name="cmd" value="_xclick">
+      <input type="hidden" name="business" value="Dee200014Blanche794@outlook.com">
+      <input type="hidden" name="item_name" value="Example Product">
+      <input type="hidden" name="amount" value="250.00">
+      <input type="hidden" name="currency_code" value="USD">
+      <label for="quantity2">Số lượng (tối đa 10):</label>
+      <input type="number" id="quantity2" name="quantity" value="1" min="1" max="10">
+      <input type="submit" value="Mua ngay – PayPal">
+    </form>
+  </div>
+
+  <!-- Product 3 -->
+  <div class="product">
+    <h2>Product 3</h2>
+    <img src="placeholder.jpg" alt="Product 3">
+    <p class="price">430 USD</p>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+      <input type="hidden" name="cmd" value="_xclick">
+      <input type="hidden" name="business" value="Dee200014Blanche794@outlook.com">
+      <input type="hidden" name="item_name" value="Product 3">
+      <input type="hidden" name="amount" value="430.00">
+      <input type="hidden" name="currency_code" value="USD">
+      <label for="quantity3">Số lượng (tối đa 10):</label>
+      <input type="number" id="quantity3" name="quantity" value="1" min="1" max="10">
+      <input type="submit" value="Mua ngay – PayPal">
+    </form>
+  </div>
+
+</div>
+
+</body>
+</html>
